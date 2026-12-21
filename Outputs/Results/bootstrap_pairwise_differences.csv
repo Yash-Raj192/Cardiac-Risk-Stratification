@@ -1,0 +1,7 @@
+Comparison,Metric,Mean difference,95% CI,Distinguishable?
+Logistic Regression - Random Forest,Recall,-0.0196,"[-0.057, 0.020]",No (interval includes 0)
+Logistic Regression - Random Forest,ROC-AUC,-0.0156,"[-0.032, 0.001]",No (interval includes 0)
+Logistic Regression - XGBoost,Recall,-0.0392,"[-0.080, -0.009]",Yes
+Logistic Regression - XGBoost,ROC-AUC,-0.0068,"[-0.026, 0.010]",No (interval includes 0)
+Random Forest - XGBoost,Recall,-0.0196,"[-0.067, 0.021]",No (interval includes 0)
+Random Forest - XGBoost,ROC-AUC,0.0088,"[-0.010, 0.028]",No (interval includes 0)

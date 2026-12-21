@@ -1,0 +1,13 @@
+Held-out hospital,n,High-risk %,Model,ROC-AUC,Recall,Precision,F1,Accuracy
+Cleveland,304,45.7,Logistic Regression,0.8588,0.8489,0.7024,0.7687,0.7664
+Cleveland,304,45.7,Random Forest,0.8611,0.8993,0.641,0.7485,0.7237
+Cleveland,304,45.7,XGBoost,0.851,0.8058,0.6914,0.7442,0.7467
+Hungary,293,36.2,Logistic Regression,0.8924,0.8962,0.6597,0.76,0.7952
+Hungary,293,36.2,Random Forest,0.8771,0.9151,0.5988,0.7239,0.7474
+Hungary,293,36.2,XGBoost,0.8678,0.8962,0.6051,0.7224,0.7509
+Switzerland,123,93.5,Logistic Regression,0.7467,0.7043,0.9643,0.8141,0.6992
+Switzerland,123,93.5,Random Forest,0.7674,0.6957,0.9639,0.8081,0.6911
+Switzerland,123,93.5,XGBoost,0.7658,0.7043,0.9643,0.8141,0.6992
+VA Long Beach,200,74.5,Logistic Regression,0.7472,0.8658,0.8113,0.8377,0.75
+VA Long Beach,200,74.5,Random Forest,0.7305,0.8456,0.8077,0.8262,0.735
+VA Long Beach,200,74.5,XGBoost,0.7254,0.8188,0.8299,0.8243,0.74

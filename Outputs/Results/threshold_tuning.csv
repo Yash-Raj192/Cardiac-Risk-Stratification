@@ -1,0 +1,7 @@
+Model,Threshold,Recall,Precision,F1,Accuracy,Missed high-risk (FN),False alarms (FP)
+Logistic Regression,Default (0.50),0.8039,0.7961,0.8,0.7772,20,21
+Logistic Regression,Recall-tuned (0.40),0.8824,0.7759,0.8257,0.7935,12,26
+Random Forest,Default (0.50),0.8235,0.7636,0.7925,0.7609,18,26
+Random Forest,Recall-tuned (0.43),0.8922,0.7521,0.8161,0.7772,11,30
+XGBoost,Default (0.50),0.8431,0.7818,0.8113,0.7826,16,24
+XGBoost,Recall-tuned (0.37),0.902,0.7731,0.8326,0.7989,10,27
