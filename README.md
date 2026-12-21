@@ -1,4 +1,10 @@
 # Cardiac Risk Stratification & Data Warehousing Pipeline
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-MySQL-4479A1?style=flat-square" alt="MySQL">
+  <img src="https://img.shields.io/badge/ML-Scikit--Learn%20%7C%20XGBoost-F2C811?style=flat-square" alt="ML">
+  <img src="https://img.shields.io/badge/Domain-Healthcare%20Analytics-2ea44f?style=flat-square" alt="Domain">
+</p>
 
 An end-to-end pipeline on the UCI Heart Disease dataset (920 patients, 4 hospitals): data audit and cleaning, a MySQL star-schema warehouse, leakage-free machine learning, and a robustness analysis.
 
