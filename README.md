@@ -77,7 +77,7 @@
 <h2>Visual Preview</h2>
 
 <p align="center">
-  <img src="Outputs_v2/figures/your_chart_name.png" width="85%" alt="Model Evaluation Preview">
+  <img src="Outputs/Figures/metric_comparison.png" width="85%" alt="Model Evaluation Preview">
 </p>
 
 <h2>Database Architecture</h2>
